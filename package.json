@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit -p ."
   },
   "devDependencies": {
-    "@types/react": "^19.3.1",
+    "@types/react": "^19.3.3",
     "@types/wordpress__block-editor": "^15.0.9",
     "@wordpress/api-fetch": "^8.2.0",
     "@wordpress/block-editor": "^20.1.0",
